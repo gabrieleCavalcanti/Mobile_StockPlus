@@ -105,7 +105,12 @@ export default function ProdutosVencimento() {
                 status === "alerta" && styles.alerta,
               ]}
             >
-              <Image source={{ uri: item.imagem }} style={styles.imagem} />
+            <Image
+              source={{
+                uri: `${api.defaults.baseURL}/uploads/Images/${item.imagem}`
+              }}
+              style={styles.imagem}
+            />
 
               <View style={styles.info}>
                 <Text style={styles.nome}>{item.nome}</Text>

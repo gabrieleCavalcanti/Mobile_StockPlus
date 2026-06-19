@@ -67,8 +67,11 @@ export default function ProdutosQtdScreen() {
         showsVerticalScrollIndicator={false}
         renderItem={({ item }) => (
           <View style={styles.card}>
+
             <Image
-              source={{ uri: item.vinculo_imagem }}
+              source={{
+                uri: `${api.defaults.baseURL}/uploads/Images/${item.vinculo_imagem}`
+              }}
               style={styles.imagem}
             />
 
